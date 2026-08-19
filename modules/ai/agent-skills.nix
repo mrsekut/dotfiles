@@ -1,6 +1,10 @@
-{ anthropic-skills, intellectronica-skills, mrsekut-skills, mrsekut-private-skills, openai-skills, playwriter-skills, cosense-skills, cognitive-rhythm-writing-skill, japanese-tech-writing-skill, grove-deep-research-skills, ... }:
+{ codex, anthropic-skills, intellectronica-skills, mrsekut-skills, mrsekut-private-skills, openai-skills, playwriter-skills, cosense-skills, cognitive-rhythm-writing-skill, japanese-tech-writing-skill, grove-deep-research-skills, ... }:
 {
   programs.agent-skills = {
+    sources.codex = {
+      path = codex;
+      subdir = "skills";
+    };
     sources.anthropic = {
       path = anthropic-skills;
       subdir = "skills";
@@ -49,6 +53,8 @@
       "japanese-tech-writing"
       "grove-search"
       "grove-insight"
+      "get-aws-credentials"
+      "share-internal-resource"
     ];
   };
 }
