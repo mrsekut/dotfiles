@@ -44,5 +44,9 @@
 	"preferredNotifChannel": "terminal_bell",
 	"switchModelsOnFlag": false,
 	"skipAutoPermissionPrompt": true,
-	"voiceEnabled": false
+	"voiceEnabled": true,
+	"voice": {
+		"enabled": true,
+		"mode": "hold"
+	}
 }
