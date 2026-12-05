@@ -180,6 +180,22 @@
         "type": "github"
       }
     },
+    "grove-deep-research-skills": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795533022,
+        "narHash": "sha256-64Con10vBKOseensF2Eg/R3Bz5fDRPnqBvratGV/XJI=",
+        "owner": "foxn2000",
+        "repo": "grove-deep-research",
+        "rev": "c4763fd4bd393159e78324a87ae213f4003da4a0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "foxn2000",
+        "repo": "grove-deep-research",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -446,6 +462,7 @@
         "crit": "crit",
         "gh-stack-skills": "gh-stack-skills",
         "git-fixup": "git-fixup",
+        "grove-deep-research-skills": "grove-deep-research-skills",
         "home-manager": "home-manager",
         "homebrew-bundle": "homebrew-bundle",
         "homebrew-cask": "homebrew-cask",

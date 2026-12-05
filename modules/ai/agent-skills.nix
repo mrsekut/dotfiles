@@ -1,4 +1,4 @@
-{ anthropic-skills, intellectronica-skills, mrsekut-skills, mrsekut-private-skills, openai-skills, playwriter-skills, cosense-skills, cognitive-rhythm-writing-skill, japanese-tech-writing-skill, ... }:
+{ anthropic-skills, intellectronica-skills, mrsekut-skills, mrsekut-private-skills, openai-skills, playwriter-skills, cosense-skills, cognitive-rhythm-writing-skill, japanese-tech-writing-skill, grove-deep-research-skills, ... }:
 {
   programs.agent-skills = {
     sources.anthropic = {
@@ -33,6 +33,12 @@
       path = japanese-tech-writing-skill;
     };
 
+    # https://zenn.dev/holy_fox/articles/016f9efb4eb4d6
+    sources.grove-deep-research = {
+      path = grove-deep-research-skills;
+      subdir = "claude-code";
+    };
+
     skills.enableAll = [ "mrsekut" "mrsekut-private" ];
     skills.enable = [
       "skill-creator"
@@ -41,6 +47,8 @@
       "screenshot"
       "cognitive-rhythm-writing"
       "japanese-tech-writing"
+      "grove-search"
+      "grove-insight"
     ];
   };
 }

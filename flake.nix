@@ -96,6 +96,10 @@
       url = "git+https://gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d";
       flake = false;
     };
+    grove-deep-research-skills = {
+      url = "github:foxn2000/grove-deep-research";
+      flake = false;
+    };
   };
 
   outputs =
@@ -122,6 +126,7 @@
       gh-stack-skills,
       cognitive-rhythm-writing-skill,
       japanese-tech-writing-skill,
+      grove-deep-research-skills,
       ...
     }:
     let
@@ -154,7 +159,7 @@
         # crit はバイナリと skill の両方を flake source から取り出すため、
         # package ではなく flake input そのものを渡し、module 側で導出する。
         inherit crit;
-        inherit anthropic-skills intellectronica-skills mrsekut-skills mrsekut-private-skills openai-skills playwriter-skills cosense-skills gh-stack-skills cognitive-rhythm-writing-skill japanese-tech-writing-skill;
+        inherit anthropic-skills intellectronica-skills mrsekut-skills mrsekut-private-skills openai-skills playwriter-skills cosense-skills gh-stack-skills cognitive-rhythm-writing-skill japanese-tech-writing-skill grove-deep-research-skills;
       };
 
       commonDarwinModules = [
