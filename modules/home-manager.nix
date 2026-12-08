@@ -41,5 +41,6 @@
     ./tmux
     ./launchd
     ./herdr
+    ./orca
   ];
 }
