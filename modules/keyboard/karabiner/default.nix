@@ -1,13 +1,10 @@
-{ lib, ... }:
+{ config, ... }:
+
 let
-  target = name: ".config/karabiner/assets/complex_modifications/${name}.json";
-in {
-  home.file.karabinerCmd = {
-    target = target "cmd";
-    text = builtins.toJSON (lib.importJSON ./cmd.json);
-  };
-  home.file.karabinerCtrlHJKL = {
-    target = target "ctrl_hjkl";
-    text = builtins.toJSON (lib.importJSON ./ctrl_hjkl.json);
-  };
+  here = "${config.home.homeDirectory}/dev/github.com/mrsekut/dotfiles/modules/keyboard/karabiner";
+in
+{
+  # Karabiner は GUI での変更を karabiner.json に書き込むので、Nix store ではなく dotfiles 内の実ファイルへリンクする。
+  # karabiner.json 単体を symlink にすると変更を検知できないため、ディレクトリごとリンクする (公式ドキュメントの推奨)。
+  home.file.".config/karabiner".source = config.lib.file.mkOutOfStoreSymlink "${here}/config";
 }
